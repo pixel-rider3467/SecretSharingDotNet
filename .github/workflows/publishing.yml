@@ -2,8 +2,10 @@ name: SecretSharingDotNet NuGet
 
 on:
   push:
-    branches:
-      - master
+    tags:
+    - 'v*'
+    paths-ignore:
+    - '**.md'
 
 jobs:
   build:
